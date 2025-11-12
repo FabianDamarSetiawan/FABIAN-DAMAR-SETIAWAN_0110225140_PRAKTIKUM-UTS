@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Service</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <fieldset>
+            <h1>Booking Service</h1>
+
+            <label for="jenis">Jenis Kendaraan</label>
+            <select id="jenis" name="jenis">
+                <option value="minibus">Minibus</option>
+                <option value="sedan">Sedan</option>
+                <option value="suv">SUV</option>
+                <option value="pickup">Pickup</option>
+            </select><br>
+
+            <label for="nama">Nama Pemesan:</label>
+            <input type="text" id="nama" name="nama"><br>
+
+            <label>Kategori Peminjam:</label>
+            <div class="radio-group">
+                <input type="radio" id="pribadi" name="kategori" value="Pribadi">
+                <label for="pribadi">Pribadi</label>
+            </div>
+            <div class="radio-group">
+                <input type="radio" id="perusahaan" name="kategori" value="Perusahaan">
+                <label for="perusahaan">Perusahaan/Organisasi</label>
+            </div><br>
+
+            <label for="deskripsi">Deskripsi Kebutuhan</label>
+            <textarea id="deskripsi" name="deskripsi"></textarea><br>
+
+            <label for="tanggal">Jam, Tanggal Service:</label>
+            <input type="date" id="tanggal" name="tanggal"><br>
+
+            <label for="montir">Request Montir:</label>
+            <input type="text" id="montir" name="montir"><br>
+
+            <label for="telp">Telpon/HP:</label>
+            <input type="text" id="telp" name="telp"><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"><br>
+
+            <div class="buttons">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </div>
+        </fieldset>
+    </form>
+</body>
+</html>
